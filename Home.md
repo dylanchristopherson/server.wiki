@@ -2,6 +2,8 @@
 
 **Server Wiki Page**
 
-* [[Hardware|Hardware]]
+[[Hardware|Hardware]]
+[[Factorio Server|Factorio]]
+
 
 
