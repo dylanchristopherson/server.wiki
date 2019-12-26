@@ -4,6 +4,8 @@
 
 [[Hardware|Hardware]]
 
+[[SSH|SSH]]
+
 [[Factorio Server|Factorio]]
 
 
