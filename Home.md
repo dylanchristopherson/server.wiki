@@ -8,5 +8,7 @@
 
 [[Factorio Server|Factorio]]
 
+journalctl -xe
+
 
 
