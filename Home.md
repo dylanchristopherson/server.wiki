@@ -6,6 +6,8 @@
 
 [[SSH|SSH]]
 
+[[Firewall|Firewall]]
+
 [[Factorio Server|Factorio]]
 
 journalctl -xe
