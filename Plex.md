@@ -15,3 +15,9 @@ The plex server should supposedly be running
 If Plex isn't popping up, make sure to let access through the firewall. 
 
     Port: 32400/tcp
+
+### Sorta helpful
+
+Plex's documentation sorta sucks
+
+ https://support.plex.tv/articles/200288586-installation/
