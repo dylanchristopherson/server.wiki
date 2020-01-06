@@ -10,5 +10,8 @@ Use a file transfer protocol to get the download to the server. Then install usi
 
 The plex server should supposedly be running
 
-    https://127.0.0.1:32400/web
+    https://127.0.0.1:32400
 
+If Plex isn't popping up, make sure to let access through the firewall. 
+
+    Port: 32400/tcp
