@@ -16,6 +16,11 @@ sudo firewall-cmd --add-port=port-number/port-type
 
 sudo firewall-cmd --runtime-to-permanent      // Must run to make changes permanent (or use the --permanent flag and restart firewall)
 
+### Example
+
+    sudo firewall-cmd --add-port=80/tcp --permanent
+    sudo firewall-cmd --reload
+
 ## Other
 
 Great general information
