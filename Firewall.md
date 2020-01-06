@@ -1,6 +1,6 @@
-## Firewalld
+# Firewalld
 
-# General commands
+## General commands
 
 sudo systemctl enable/disable/start/stop/restart/status firewalld
 
@@ -8,7 +8,7 @@ sudo firewall-cmd --list-all
 
 sudo firewall-cmd --help
 
-# Opening Ports
+## Opening Ports
 
 firewall-cmd --list-ports
 
@@ -16,7 +16,7 @@ sudo firewall-cmd --add-port=port-number/port-type
 
 sudo firewall-cmd --runtime-to-permanent      // Must run to make changes permanent (or use the --permanent flag and restart firewall)
 
-# Other
+## Other
 
 Great general information
 
