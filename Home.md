@@ -19,6 +19,8 @@ sudo dnf update
 
 [[Plex|Plex]]
 
+[[Docker|Docker]]
+
 [[Factorio Server|Factorio]]
 
 journalctl -xe
