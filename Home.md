@@ -23,6 +23,8 @@ sudo dnf update
 
 [[Factorio Server|Factorio]]
 
+[[Minecraft|Minecraft]]
+
 journalctl -xe
 
 
