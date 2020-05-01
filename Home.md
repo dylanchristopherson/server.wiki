@@ -25,7 +25,7 @@ sudo dnf update
 
 [[Minecraft|Minecraft]]
 
-[[Webpage|Webpage]]
+[[Webserver|Webserver]]
 
 journalctl -xe
 
