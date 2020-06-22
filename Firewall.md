@@ -8,9 +8,12 @@ sudo firewall-cmd --list-all
 
 sudo firewall-cmd --help
 
-## Opening Ports
+firewall-cmd --list-services
 
 firewall-cmd --list-ports
+
+## Opening Ports
+
 
 sudo firewall-cmd --add-port=port-number/port-type
 
