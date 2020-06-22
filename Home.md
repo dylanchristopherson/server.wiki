@@ -27,6 +27,8 @@ sudo dnf update
 
 [[Webserver|Webserver]]
 
+[[Nextcloud|Nextcloud]]
+
 journalctl -xe
 
 
