@@ -21,7 +21,7 @@
 
 ## Closing Ports
 
-firewall-cmd --remove-port=port-number/port-type
+    $ firewall-cmd --remove-port=port-number/port-type
 
 ### Example
 
