@@ -21,3 +21,7 @@ https://fedoraproject.org/wiki/Nextcloud
     FLUSH PRIVILEGES;
 
     quit
+
+## NextCloud
+
+https://192.168.1.15/nextcloud/index.php
