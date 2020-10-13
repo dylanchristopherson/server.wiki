@@ -10,6 +10,10 @@ Other stuff
 
     $ systemctl start httpd.service
 
+Config file
+
+    $ /etc/httpd/conf/httpd.conf
+
 https://docs.fedoraproject.org/en-US/quick-docs/getting-started-with-apache-http-server/
 
 Look into TSL/SSL support
