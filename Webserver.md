@@ -14,6 +14,11 @@ Config file
 
     $ /etc/httpd/conf/httpd.conf
 
+Change the default port
+
+    $ vim /etc/httpd/conf/httpd.conf
+    $ sudo systemctl restart httpd
+
 https://docs.fedoraproject.org/en-US/quick-docs/getting-started-with-apache-http-server/
 
 Look into TSL/SSL support
