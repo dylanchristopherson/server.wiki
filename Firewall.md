@@ -2,15 +2,15 @@
 
 ## General commands
 
-sudo systemctl enable/disable/start/stop/restart/status firewalld
+    $ sudo systemctl enable/disable/start/stop/restart/status firewalld
 
-sudo firewall-cmd --list-all
+    $ sudo firewall-cmd --list-all
 
-sudo firewall-cmd --help
+    $ sudo firewall-cmd --help
 
-firewall-cmd --list-services
+    $ firewall-cmd --list-services
 
-firewall-cmd --list-ports
+    $ firewall-cmd --list-ports
 
 ## Opening Ports
 
