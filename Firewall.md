@@ -26,6 +26,9 @@ firewall-cmd --remove-port=port-number/port-type
 ### Example
 
     $ sudo firewall-cmd --add-port=80/tcp --permanent
+
+## After changes
+
     $ sudo firewall-cmd --reload
 
 ## Other
