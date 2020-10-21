@@ -1,6 +1,6 @@
 HTTP
 
-AFter making any changes to your server configuration, execute the following command:
+After making any changes to your server configuration, execute the following command:
 
     $ apachectl reload
 
