@@ -22,6 +22,7 @@ systemctl restart nginx
 ```
 
 nginx config test: `sudo nginx -t`
+debugging: `nginx -c /etc/nginx/nginx.conf -t`
 
 
 
