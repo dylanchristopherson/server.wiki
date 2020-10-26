@@ -10,7 +10,17 @@ systemctl start nginx.service
 
 **Configuration**
 
+```
 Config file: `/etc/nginx/nginx.conf`
+```
+
+Reloading file
+
+```
+systemctl restart nginx
+```
+
+
 
 
 
