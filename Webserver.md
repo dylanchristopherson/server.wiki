@@ -5,7 +5,7 @@
 ```
 dnf install nginx`
 systemctl enable nginx.service
-systemctl enable start nginx.service
+systemctl start nginx.service
 ```
 
 **Configuration**
