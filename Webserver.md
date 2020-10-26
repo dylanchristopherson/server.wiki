@@ -20,6 +20,7 @@ Reloading file
 systemctl restart nginx
 ```
 
+nginx config test: `sudo nginx -t`
 
 
 
