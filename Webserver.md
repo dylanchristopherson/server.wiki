@@ -22,7 +22,10 @@ systemctl restart nginx
 ```
 
 nginx config test: `sudo nginx -t`
+
 debugging: `nginx -c /etc/nginx/nginx.conf -t`
+
+checking ports: `sudo fuser -k <port-number>/tcp`    Ex: sudo fsuer -k 80/tcp
 
 
 
