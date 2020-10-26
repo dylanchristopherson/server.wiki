@@ -8,10 +8,11 @@ systemctl enable nginx.service
 systemctl start nginx.service
 ```
 
-**Configuration**
+**Configuration files**
 
 ```
-Config file: `/etc/nginx/nginx.conf`
+/etc/nginx/nginx.conf
+/etc/nginx/nginx.conf.default
 ```
 
 Reloading file
