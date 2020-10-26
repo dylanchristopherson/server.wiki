@@ -1,4 +1,24 @@
-HTTP
+### **nginx**
+
+**Installation**
+
+```
+dnf install nginx`
+systemctl enable nginx.service
+systemctl enable start nginx.service
+```
+
+**Configuration**
+
+Config file: `/etc/nginx/nginx.conf`
+
+
+
+
+
+
+
+### **HTTP**
 
 After making any changes to your server configuration, execute the following command:
 
