@@ -21,11 +21,11 @@ Reloading file
 systemctl restart nginx
 ```
 
-nginx config test: `sudo nginx -t`
+`sudo nginx -t` nginx config test
 
-debugging: `nginx -c /etc/nginx/nginx.conf -t`
+`sudo fuser -k <port-number>/tcp`    Ex: sudo fsuer -k 80/tcp   checking ports: 
 
-checking ports: `sudo fuser -k <port-number>/tcp`    Ex: sudo fsuer -k 80/tcp
+`sudo netstat -plant | grep 80`
 
 
 
