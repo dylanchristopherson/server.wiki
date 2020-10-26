@@ -28,7 +28,7 @@ systemctl restart nginx
 `sudo netstat -plant | grep 80`
 
 
-
+Using port **8080** for now: https://serverfault.com/questions/566317/nginx-no-permission-to-bind-port-8090-but-it-binds-to-80-and-8080
 
 
 
