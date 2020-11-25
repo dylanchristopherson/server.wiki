@@ -31,6 +31,8 @@ Something super cool with Fedora, port 9090 has a web console that share's a lot
 
 [[Server welcome message|Welcome message]]
 
+[[SSH-Keys|SSH-Keys]]
+
 journalctl -xe
 
 
