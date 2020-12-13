@@ -16,6 +16,6 @@ Reverse Proxy with nginx
 
 Learn about nginx config file
 
-Lets encrypt - Certbot
+Lets encrypt - Certbot `sudo certbot --nginx`
 
 Nginx
