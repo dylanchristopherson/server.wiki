@@ -2,6 +2,10 @@ Nextcloud stuff
 
 https://fedoraproject.org/wiki/Nextcloud
 
+Lets Encrypt - cert bot
+
+`sudo certbot -v`
+
 ## MariaDB
 
     dnf install mariadb-server
