@@ -33,6 +33,8 @@ Something super cool with Fedora, port 9090 has a web console that share's a lot
 
 [[SSH-Keys|SSH-Keys]]
 
+[[Jenkins|Jenkins]]
+
 journalctl -xe
 
 
