@@ -21,7 +21,7 @@ Reloading file
 systemctl restart nginx
 ```
 
-`sudo nginx -t` nginx config test
+`sudo nginx -t` Check if your nginx config is valid 
 
 `sudo fuser -k <port-number>/tcp`    Ex: sudo fsuer -k 80/tcp   checking ports: 
 
