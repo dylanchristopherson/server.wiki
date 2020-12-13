@@ -12,6 +12,8 @@ ddclient
 
 ddclient
 
+Reverse Proxy with nginx
+
 Learn about nginx config file
 
 Lets encrypt - Certbot
