@@ -25,11 +25,9 @@ Something super cool with Fedora, port 9090 has a web console that share's a lot
 
 [[Minecraft|Minecraft]]
 
-[[Webserver|Webserver]]
-
 [[Nginx|Nginx]]
 
-[[Webserver|Webserver]]
+[[Apache|Apache]]
 
 [[Nextcloud|Nextcloud]]
 
