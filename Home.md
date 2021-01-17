@@ -41,6 +41,8 @@ Something super cool with Fedora, port 9090 has a web console that share's a lot
 
 [[RV340 Router stuff|RV340]]
 
+[[Speedtest|Speedtest]]
+
 Cloudflare
 
 Find a random file name: `sudo find / -name filename.txt`
