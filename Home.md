@@ -43,6 +43,8 @@ Something super cool with Fedora, port 9090 has a web console that share's a lot
 
 [[Speedtest|Speedtest]]
 
+[[Pihole|Pihole]]
+
 Cloudflare
 
 Find a random file name: `sudo find / -name filename.txt`
