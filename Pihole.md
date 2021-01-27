@@ -13,3 +13,9 @@ Your Admin Webpage login password is k80XdD-k
 The admin page uses lighttpd as it's webserver. 
 
 `/etc/lighttpd/lighttpd.conf`
+
+-> Port 8081
+
+Then need to open the ports in my firewall to be able to access the admin page
+
+http://192.168.1.125:8081/admin/
