@@ -6,7 +6,7 @@ The install log is in /etc/pihole
 
 View the web interface at http://pi.hole/admin or http://192.168.1.1.125/admin
 
-Your Admin Webpage login password is k80XdD-k
+Your Admin Webpage login password is k80XdD
 
 **Admin Page**
 
