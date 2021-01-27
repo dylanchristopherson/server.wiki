@@ -8,8 +8,9 @@ Something super cool with Fedora, port 9090 has a web console that share's a lot
 
 `http://localhost:9090`
 
-`sudo dnf upgrade`
+Update: `sudo dnf upgrade`
 
+Renew: `sudo dhclient -r; sudo dhclient`
 
 [[Hardware|Hardware]]
 
