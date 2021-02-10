@@ -46,6 +46,8 @@ Renew: `sudo dhclient -r; sudo dhclient`
 
 [[Pihole|Pihole]]
 
+[[nmap|nmap]]
+
 Cloudflare
 
 Find a random file name: `sudo find / -name filename.txt`
