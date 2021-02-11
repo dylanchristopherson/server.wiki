@@ -48,6 +48,8 @@ Renew: `sudo dhclient -r; sudo dhclient`
 
 [[nmap|nmap]]
 
+[[3D Printer|3D Printer]]
+
 Cloudflare
 
 Find a random file name: `sudo find / -name filename.txt`
