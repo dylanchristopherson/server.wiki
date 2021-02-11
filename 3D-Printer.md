@@ -8,6 +8,11 @@ Website:  https://octoprint.org/
 
 Docs: https://docs.octoprint.org/en/master/ 
 
+
+Seems like a good place to start -> https://www.google.com/search?client=firefox-b-1-d&sxsrf=ALeKk01Aqb23tx17kNtcwj78B9_Llrzhag:1613019062517&q=set+up+a+printer+profile+for+folgertech+prusa+i3+3d+printer&spell=1&sa=X&ved=2ahUKEwj8yvKhhOHuAhXHZs0KHVu7CJYQBSgAegQIBxAw&biw=943&bih=908
+
+Figure out how to use octoprint and then maybe gcode...
+
 ## Notes from Sebastian
 
 This is the start g-code
