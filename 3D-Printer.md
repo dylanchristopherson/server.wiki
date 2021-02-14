@@ -75,3 +75,5 @@ Oh, the BLTouch
 and one more forum: 
 
 https://reprap.org/forum/list.php?406
+
+0.4 mm tip
