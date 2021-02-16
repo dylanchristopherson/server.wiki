@@ -19,3 +19,12 @@ The admin page uses lighttpd as it's webserver.
 Then need to open the ports in my firewall to be able to access the admin page
 
 http://192.168.1.125:8081/admin/
+
+**Pointing Router DNS at Pi hole**
+
+Go to `Wan` -> `Wan settings` -> edit `Wan1`
+
+Change `DHCP Settings
+DNS Server:` to `Use DNS as below`
+
+Then, plug in the IP to your DNS sinkhole 192.168.1.125
