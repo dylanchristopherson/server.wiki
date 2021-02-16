@@ -1,3 +1,7 @@
+`pihole status
+
+**General info**
+
 https://github.com/pi-hole/pi-hole
 
 IPv4: 192.168.1.125
