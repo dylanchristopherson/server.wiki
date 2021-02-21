@@ -78,9 +78,11 @@ https://reprap.org/forum/list.php?406
 
 0.4 mm tip
 
-##Learning gcode and Marlin##
+### Learning gcode and Marlin
 
 **gcode** - G-code is the most widely used computer numerical control programming language. It is used mainly in computer-aided manufacturing to control automated machine tools, and has many variants
 
 Marlin is an open source firmware for the RepRap family of replicating rapid prototypers - popularly known as "3D printers". 
+
+Firmare is a specific class of computer software that provides the low level control for a device's specific hardware
 
