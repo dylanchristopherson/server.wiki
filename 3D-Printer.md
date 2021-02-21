@@ -96,4 +96,4 @@ Arduino runs a firmware called **Marlin**
 
 ### Printing nozzle
 
-From his notes. Supposedly have the `e3dv6 lite`. Looks to be an 0.4 mm nozzle
+Supposedly have the `e3dv6 lite` tip. 0.4 mm nozzle
