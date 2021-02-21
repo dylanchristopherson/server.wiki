@@ -1,5 +1,11 @@
 Folgertech-prusa-i3
 
+Workflow. Download an stl file from thingiverse or somewhere else. Use Ultimaker cura to take stl file, add in start and end gcode commands, and then "slice" to create final gcode. Import gcode into octoprint which is connected to the 3d printer. The 3d printer then reads the gcode and prints the object
+
+## Ultimaker Cura
+
+The slicer to create gcode from stl files
+
 ## Octoprint 
 
 Provides a snappy web interface for controlling consumer grade 3d printers
