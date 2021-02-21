@@ -94,3 +94,6 @@ Firmare is a specific class of computer software that provides the low level con
 
 Arduino runs a firmware called **Marlin**
 
+### Printing nozzle
+
+From his notes. Supposedly have the `e3dv6 lite`. Looks to be an 0.4 mm nozzle
