@@ -86,3 +86,5 @@ Marlin is an open source firmware for the RepRap family of replicating rapid pro
 
 Firmare is a specific class of computer software that provides the low level control for a device's specific hardware
 
+Arduino runs a firmware called **Marlin**
+
