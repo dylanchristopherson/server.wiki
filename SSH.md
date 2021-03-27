@@ -39,3 +39,10 @@ Make sure to either reboot or restart the server
 ## SSH Config
 
 `vim ~/.ssh/config`
+
+Default template for ssh config
+```
+Host <hostname>
+        HostName <hostname>   ex: 127.0.0.1
+        User <user>           ex: dylan
+```
