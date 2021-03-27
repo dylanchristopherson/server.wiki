@@ -35,3 +35,7 @@ ChallengeResponseAuthentication no
 ```
 
 Make sure to either reboot or restart the server
+
+## SSH Config
+
+`vim ~/.ssh/config`
