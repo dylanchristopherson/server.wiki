@@ -1,6 +1,8 @@
 https://k3s.io/
 
 Lightweight Kubernetes. Easy to install, half the memory, all in a binary less than 100 MB.
+- Packaged as a single binary
+- Operation of all Kubernetes control plane complonents is encapsulated in a single binary and process. This allows K3s to automate and manage complex cluster operations like distributing certificates 
 
 Installing - `curl -sfL https://get.k3s.io | sh -`
 
