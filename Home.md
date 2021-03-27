@@ -36,6 +36,8 @@ Renew: `sudo dhclient -r; sudo dhclient`
 
 [[Jenkins|Jenkins]]
 
+[[k3s|k3s]]
+
 [[ddclient|ddclient]]
 
 [[Github|Github]]
