@@ -25,3 +25,5 @@ https://kubernetes.io/docs/setup/production-environment/tools/kubeadm/create-clu
 **minikube**
 
 https://minikube.sigs.k8s.io/docs/start/
+
+`minikube start`
