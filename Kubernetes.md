@@ -21,3 +21,7 @@ https://github.com/kubernetes-sigs/kubespray
 Good for a single node cluster?
 
 https://kubernetes.io/docs/setup/production-environment/tools/kubeadm/create-cluster-kubeadm/
+
+**minikube**
+
+https://minikube.sigs.k8s.io/docs/start/
