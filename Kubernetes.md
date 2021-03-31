@@ -15,3 +15,9 @@ Get nodes - `k3s kubectl get node`
 **kubespray**
 
 https://github.com/kubernetes-sigs/kubespray
+
+**kubeadm**
+
+Good for a single node cluster?
+
+https://kubernetes.io/docs/setup/production-environment/tools/kubeadm/create-cluster-kubeadm/
