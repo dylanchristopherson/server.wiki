@@ -32,3 +32,7 @@ Change `DHCP Settings
 DNS Server:` to `Use DNS as below`
 
 Then, plug in the IP to your DNS sinkhole 192.168.1.125
+
+**Blocklist from Collin**
+
+https://firebog.net/
