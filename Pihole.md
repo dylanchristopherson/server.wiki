@@ -1,4 +1,6 @@
-`pihole status
+Conf files
+
+`/etc/pihole/setupVars.conf`
 
 **General info**
 
