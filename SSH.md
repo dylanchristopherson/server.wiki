@@ -46,3 +46,4 @@ Host <hostname>
         HostName <hostname>   ex: 127.0.0.1
         User <user>           ex: dylan
 ```
+Use the DNS name
