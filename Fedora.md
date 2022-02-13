@@ -1,8 +1,14 @@
 Update: `sudo dnf upgrade`
+
 See free space on mounted disks: `sudo df -h`
 
+### Release cycle
 
+Fedora releases two major OS versions every year! Make sure to stay updated
 
+[EOL releases](https://docs.fedoraproject.org/en-US/releases/eol/)
+
+[Upgrading to a new release of fedora](https://docs.fedoraproject.org/en-US/quick-docs/upgrading/)
 
 ### Troubleshooting
 
