@@ -10,6 +10,12 @@ Fedora releases two major OS versions every year! Make sure to stay updated
 
 [Upgrading to a new release of fedora](https://docs.fedoraproject.org/en-US/quick-docs/upgrading/)
 
+### Taking a system backup
+
+https://fedoramagazine.org/taking-smart-backups-duplicity/
+
+May need to look into this more...
+
 ### Troubleshooting
 
 [/dev/mapper-fedora-root is full](https://gist.github.com/181192/cf7eb42a25538ccdb8d0bb7dd57cf236)
