@@ -20,6 +20,10 @@ https://fedoramagazine.org/taking-smart-backups-duplicity/
 
 May need to look into this more...
 
+### tmux
+
+`sudo dnf -y install tmux`
+
 ### Troubleshooting
 
 [/dev/mapper-fedora-root is full](https://gist.github.com/181192/cf7eb42a25538ccdb8d0bb7dd57cf236)
