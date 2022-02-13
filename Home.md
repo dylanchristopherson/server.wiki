@@ -12,6 +12,8 @@ Update: `sudo dnf upgrade`
 
 Renew: `sudo dhclient -r; sudo dhclient`
 
+[[Fedora|Fedora]]
+
 [[Hardware|Hardware]]
 
 [[SSH|SSH]]
