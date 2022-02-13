@@ -7,7 +7,7 @@ See free space on mounted disks: `sudo df -h`
 ### Troubleshooting
 
 [/dev/mapper-fedora-root is full](https://gist.github.com/181192/cf7eb42a25538ccdb8d0bb7dd57cf236)
-
+[Other link that's necessary](https://unix.stackexchange.com/a/389552)
 ```
 
 [dylan@sigma ~]$ sudo df -h
