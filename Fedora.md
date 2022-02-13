@@ -10,6 +10,10 @@ Fedora releases two major OS versions every year! Make sure to stay updated
 
 [Upgrading to a new release of fedora](https://docs.fedoraproject.org/en-US/quick-docs/upgrading/)
 
+### Keep a task running in the background
+
+https://askubuntu.com/questions/8653/how-to-keep-processes-running-after-ending-ssh-session
+
 ### Taking a system backup
 
 https://fedoramagazine.org/taking-smart-backups-duplicity/
