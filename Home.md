@@ -14,6 +14,8 @@ Renew: `sudo dhclient -r; sudo dhclient`
 
 [[Fedora|Fedora]]
 
+[[Manjaro|Manjaro]]
+
 [[Hardware|Hardware]]
 
 [[SSH|SSH]]
