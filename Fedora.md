@@ -6,3 +6,27 @@ Update: `sudo dnf upgrade`
 ### Troubleshooting
 
 [/dev/mapper-fedora-root is full](https://gist.github.com/181192/cf7eb42a25538ccdb8d0bb7dd57cf236)
+
+```
+
+[dylan@sigma ~]$ sudo df -h
+Filesystem               Size  Used Avail Use% Mounted on
+devtmpfs                  16G     0   16G   0% /dev
+tmpfs                     16G  592K   16G   1% /dev/shm
+tmpfs                     16G   50M   16G   1% /run
+tmpfs                     16G     0   16G   0% /sys/fs/cgroup
+/dev/mapper/fedora-root   15G   15G   20K 100% /
+tmpfs                     16G   24K   16G   1% /tmp
+/dev/loop0                56M   56M     0 100% /var/lib/snapd/snap/core18/2074
+/dev/loop2                11M   11M     0 100% /var/lib/snapd/snap/kubectl/1931
+/dev/loop3               100M  100M     0 100% /var/lib/snapd/snap/core/10958
+/dev/loop5               9.2M  9.2M     0 100% /var/lib/snapd/snap/kubectl/1861
+/dev/loop1                62M   62M     0 100% /var/lib/snapd/snap/core20/975
+/dev/loop6                50M   50M     0 100% /var/lib/snapd/snap/certbot/1042
+/dev/loop4                56M   56M     0 100% /var/lib/snapd/snap/core18/1997
+/dev/loop7                51M   51M     0 100% /var/lib/snapd/snap/certbot/1093
+/dev/loop9               100M  100M     0 100% /var/lib/snapd/snap/core/10908
+/dev/loop8                62M   62M     0 100% /var/lib/snapd/snap/core20/904
+/dev/sda1               1014M  281M  734M  28% /boot
+
+```
