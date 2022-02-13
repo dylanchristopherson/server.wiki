@@ -1,4 +1,5 @@
 Update: `sudo dnf upgrade`
+See free space on mounted disks: `sudo df -h`
 
 
 
