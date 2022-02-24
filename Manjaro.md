@@ -11,3 +11,5 @@ https://wiki.manjaro.org/index.php/Install_Desktop_Environments
 `sudo systemctl start nginx.service`
 
 Configuration file to redirect from the default page to my pages!
+
+`/etc/nginx/nginx.conf`
