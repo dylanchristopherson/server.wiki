@@ -25,3 +25,8 @@ FROM nginx
 After building the dockerfile
 
 `docker run --name <container-name> -p 80:80 -d <image-name>`
+
+**Building off the original image**
+
+https://jayvanblaricum.medium.com/make-a-static-webpage-with-docker-and-a-custom-nginx-image-b167f7c06c9f
+
