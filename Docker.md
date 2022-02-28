@@ -8,11 +8,11 @@ https://github.com/docker/cli/issues/297
 
 ### Building and running dockerfiles
 
-docker build -t <container-name> .
+`docker build -t <container-name> .`
 
-docker run -it <container-name> /bin/bash     // This will allow me to spin up any container and not have to worry about if there is something to keep it alive!
+`docker run -it <container-name> /bin/bash`     // This will allow me to spin up any container and not have to worry about if there is something to keep it alive!
 
-docker build -t <container-name> . -f <dockerfile>.Dockerfile
+`docker build -t <container-name> . -f <dockerfile>.Dockerfile`
 
 ### Running nginx container
 
