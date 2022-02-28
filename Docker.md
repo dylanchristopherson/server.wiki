@@ -23,4 +23,5 @@ FROM nginx
 ```
 
 After building the dockerfile
-`docker run --name <container-name> -p 80:80 -d <image-name>
+
+`docker run --name <container-name> -p 80:80 -d <image-name>`
