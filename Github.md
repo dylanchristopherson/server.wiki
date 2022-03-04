@@ -1,3 +1,8 @@
+Clone a wiki
+
+https://gist.github.com/subfuzion/0d3f19c4f780a7d75ba2
+Any GitHub wiki can be cloned by appending wiki.git to the repo url, so the clone url for the repo https://myorg/myrepo/ is: git@github.com:myorg/myrepo.wiki.git (for ssh) or https://github.com/my/myrepo.wiki.git (for https).
+
 Download the E-book from the left side of the page:
 
 https://git-scm.com/book/en/v2
