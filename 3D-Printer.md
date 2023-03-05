@@ -97,3 +97,12 @@ Arduino runs a firmware called **Marlin**
 ### Printing nozzle
 
 Supposedly have the `e3dv6 lite` tip. 0.4 mm nozzle
+
+### Dalton notes
+
+Manual installation: https://octoprint.org/download/#installing-manually
+
+Next steps
+- Add pre/post print and attempt a new print
+- Make a copy and then back up to new instance
+- Make sure I can print
